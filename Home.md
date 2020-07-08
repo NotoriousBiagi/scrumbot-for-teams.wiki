@@ -1,5 +1,5 @@
-## ScrumBot for MS Teams App
-ScrumBot for Teams is a scrum assistant app that enables users to schedule, configure and conduct daily scrum sessions within MS Teams.
+## ScrumBot for Teams
+ScrumBot for Teams is a scrum assistant app that enables users to schedule, configure and conduct daily scrum sessions within Microsoft Teams.
 
 The app is installed at the team level. All members added to a scrum team can participate in scrum events.
 
@@ -11,6 +11,12 @@ The app runs on a fixed daily schedule enabling members to participate remotely 
 * Select the team members who will be part of the scrum
 * Configure multiple scrums to run in the same and/or different channels
 * Export scrum details for the past 30 days in a flat file (CSV)
+
+### Scrum Workflow:
+1. The app will automatically start the scrum at the specified time
+2. An adaptive card will appear with options to share status updates, view details entered by other scrum team members, and end the scrum.
+_The card displays the status of the scrum (either `active` or `closed`), the number of participants who have contributed to the scrum or have marked their status as blocked
+3. Users have the ability to share their daily scrum updates, view details submitted by other team members and end the scrum
 
 This application is a fork of the Microsoft Office Developer open source developer tools suite on GitHub and is derived from the Scrums for Channels App Template
 
